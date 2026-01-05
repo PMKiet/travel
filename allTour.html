@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ND Travel</title>
+  <link rel="stylesheet" href="./css/main.css" />
+  <link rel="stylesheet" href="icons/fontawesome-free-6.7.2-web/css/all.css" />
+  <link rel="stylesheet" href="./swiper/swiper-12.0.3/package/swiper-bundle.min.css" />
+  <!-- <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    /> -->
+</head>
+
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="nav-bar">
+        <img class="logo" src="./imgs/logo.png" alt="" />
+        <div class="nav-bar-middle">
+          <ul>
+            <li>
+              <a href="index.html">Trang chủ</a>
+            </li>
+            <li>
+              <a href="introduce.html">Giới thiệu</a>
+            </li>
+            <li>
+              <a href="#">Tour du lịch</a>
+            </li>
+            <li>
+              <a href="blog.html">Tin tức</a>
+            </li>
+            <li>
+              <a href="#">Faqs</a>
+            </li>
+            <li>
+              <a href="contactPage.html">Liên hệ</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="overlay"></div>
+
+        <div class="nav-bar-right">
+          <a href="#" class="nav-bar-right-item">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+          <a href="#" class="nav-bar-right-item">
+            <i class="fa-regular fa-circle-user"></i>
+          </a>
+          <a href="#" class="nav-bar-right-item">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+          <a href="#" class="nav-bar-right-item nav-bar-hotline">
+            <i class="fa-solid fa-headset"></i>
+            <div>
+              <span>Hotline</span>
+              <span>1900 2240</span>
+            </div>
+          </a>
+          <a href="#" class="nav-bar-right-item nav-bar-menu-icon">
+            <i class="fa-solid fa-align-left"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="nav">
+      <div>
+        <span>Trang chủ</span>
+        <i class="fa-solid fa-angle-right"></i>
+        <span>Tất cả sản phẩm</span>
+      </div>
+    </div>
+
+    <div class="all-tour">
+      <div>
+        <div class="overlay"></div>
+
+        <div class="side-bar fixed">
+          <div class="btn-show-side-bar">
+            <i class="fa-solid fa-square-caret-left"></i>
+          </div>
+          <div class="btn-hidden-side-bar">
+            <i class="fa-solid fa-square-caret-right"></i>
+          </div>
+          <h2>Doanh mục</h2>
+          <div class="in-out">
+            <p>Tour trong nước <i class="fa-solid fa-caret-down"></i></p>
+            <p>Tour nước ngoài <i class="fa-solid fa-caret-down"></i></p>
+          </div>
+
+          <div class="choose-price">
+            <h3>Chọn mức giá</h3>
+            <p>
+              <input type="checkbox" />
+              Giá dưới 1.000.000đ
+            </p>
+            <p>
+              <input type="checkbox" />
+              1.000.000đ - 3.000.000đ
+            </p>
+            <p>
+              <input type="checkbox" />
+              3.000.000đ - 5.000.000đ
+            </p>
+            <p>
+              <input type="checkbox" />
+              5.000.000đ - 7.000.000đ
+            </p>
+            <p>
+              <input type="checkbox" />
+              7.000.000đ - 9.000.000đ
+            </p>
+            <p>
+              <input type="checkbox" />
+              Giá trên 9.000.000đ
+            </p>
+          </div>
+
+          <div class="choose-price">
+            <h3>ĐIểm khởi hành</h3>
+            <p>
+              <input type="checkbox" />
+              hà nội
+            </p>
+            <p>
+              <input type="checkbox" />
+              TP Hồ Chí Minh
+            </p>
+            <p>
+              <input type="checkbox" />
+              Huế
+            </p>
+            <p>
+              <input type="checkbox" />
+              Đà năngx
+            </p>
+            <p>
+              <input type="checkbox" />
+              Bình dương
+            </p>
+            <p class="view-more">
+              Xem thêm
+              <i class="fa-solid fa-angle-down"></i>
+            </p>
+          </div>
+
+          <div class="choose-price">
+            <h3>ĐIểm đến</h3>
+            <p>
+              <input type="checkbox" />
+              úc
+            </p>
+            <p>
+              <input type="checkbox" />
+              Trung Quốc
+            </p>
+            <p>
+              <input type="checkbox" />
+              Hàn Quốc
+            </p>
+            <p>
+              <input type="checkbox" />
+              Nhật Bản
+            </p>
+            <p>
+              <input type="checkbox" />
+              Singapore
+            </p>
+            <p class="view-more">
+              Xem thêm
+              <i class="fa-solid fa-angle-down"></i>
+            </p>
+          </div>
+        </div>
+
+        <div class="list-tour">
+          <div class="list-tour-wrapper">
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp5.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Vinh </span>
+                </div>
+                <span>Vinh - Trương Gia Giới - Phượng Hoàng Cổ Trấn 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">9.500.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp2.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span>Khởi hành từ: HCM</span>
+                </div>
+                <span>HCM - Seoul - Đảo Nami - Trượt Tuyết Elysian 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">15.000.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp4.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Đà Nẵng </span>
+                </div>
+                <span>Phượng Hoàng Cổ Trấn - Trương Gia Giới - Vũ Lăng Nguyên
+                  6N5Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">Liên hệ</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp6.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Hà Nội </span>
+                </div>
+                <span>Hà Nội - Seoul - Nami - 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">12.000.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span> Thời gian: 5N4Đ </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp2.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span>Khởi hành từ: HCM</span>
+                </div>
+                <span>HCM - Seoul - Đảo Nami - Trượt Tuyết Elysian 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">15.000.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp5.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Vinh </span>
+                </div>
+                <span>Vinh - Trương Gia Giới - Phượng Hoàng Cổ Trấn 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">9.500.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp2.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span>Khởi hành từ: HCM</span>
+                </div>
+                <span>HCM - Seoul - Đảo Nami - Trượt Tuyết Elysian 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">15.000.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp4.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Đà Nẵng </span>
+                </div>
+                <span>Phượng Hoàng Cổ Trấn - Trương Gia Giới - Vũ Lăng Nguyên
+                  6N5Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">Liên hệ</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>Thời gian: 5N4Đ</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tgp-item tour-item">
+              <div class="item-thumb">
+                <i class="fa-regular fa-heart"></i>
+                <div class="thumb-img">
+                  <img src="imgs/sp6.webp" alt="" />
+                </div>
+                <i class="fa-solid fa-plane"></i>
+              </div>
+
+              <div class="item-info">
+                <div class="start">
+                  <i class="fa-solid fa-location-pin"></i>
+                  <span> Khởi hành từ: Hà Nội </span>
+                </div>
+                <span>Hà Nội - Seoul - Nami - 5N4Đ</span>
+                <div class="star">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price">12.000.000₫</div>
+                <div class="time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span> Thời gian: 5N4Đ </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pagination">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+            <span>4</span>
+            <span>...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="contact-wrapper">
+      <div class="contact">
+        <h2 class="title">Theo dõi và cập nhật tin tức mới nhất</h2>
+        <p>
+          Vinh hạnh của chúng tôi là mang đến cho bạn những chuyến đi đáng
+          nhớ. Mang đến cho bạn những chuyến đi đầy cảm hứng. Khám phá những
+          vùng đất mới. Tự do khám phá cùng chúng tôi.
+        </p>
+
+        <div>
+          <input type="text" name="" id="" placeholder="Nhập mail của bạn" />
+          <button>Theo dõi</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="top-footer">
+        <div>
+          <div class="footer-list">
+            <h4>THÔNG TIN LIÊN HỆ</h4>
+            <div class="footer-item">
+              <strong>Địa chỉ</strong>
+              <p>Tòa nhà Ladeco, 266 Đội Cấn, Ba Đình, Hà Nội</p>
+            </div>
+            <div class="footer-item">
+              <strong>Email</strong>
+              <p>support@sapo.vn</p>
+            </div>
+            <div class="footer-item">
+              <strong>Hotline</strong>
+              <p>1900 6750</p>
+            </div>
+            <div class="footer-item">
+              <strong>Thời gian hỗ trợ</strong>
+              <p>08:30 - 21:30 các ngày trong tuần</p>
+            </div>
+          </div>
+
+          <div class="footer-list">
+            <h4>Hướng dẫn</h4>
+            <span>Trang chủ</span>
+            <span>Giới thiệu</span>
+            <span>Tour du lịch</span>
+            <span>Tin tức</span>
+            <span>Fags</span>
+            <span>Liên hệ</span>
+          </div>
+
+          <div class="footer-list">
+            <h4>THÔNG TIN CHI TIẾT</h4>
+            <span>Về chúng tôi</span>
+            <span>Câu hỏi thường gặp</span>
+            <span>Điều kiện, điều khoản</span>
+            <span>Quy chế hoạt động</span>
+            <span>Liên hệ</span>
+          </div>
+        </div>
+
+        <div class=" ">
+          <span>@ Bản quyền thuộc về ND</span>
+          <span>Theme cung cấp nởi <a href="#">Sapo</a></span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="scripts.js" type="module"></script>
+</body>
+
+</html>

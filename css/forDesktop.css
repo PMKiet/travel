@@ -1,0 +1,110 @@
+@media (min-width: 1024px) {
+    .nav-bar-menu-icon {
+        display: none;
+    }
+
+    .nav-bar-right-item i {
+        padding-right: 15px;
+        margin-right: 15px;
+    }
+
+    .nav-bar-hotline,
+    .nav-bar-hotline i {
+        padding: unset;
+        margin: unset;
+        border: none;
+    }
+
+    .nav-bar-middle {
+        position: unset;
+        z-index: 1;
+        width: auto;
+        height: auto;
+        transform: unset;
+    }
+
+    .nav-bar-middle ul {
+        display: flex;
+    }
+
+    .nav-bar-middle ul li {
+        margin-right: 10px;
+    }
+
+    .nav-bar-middle a {
+        font-size: 15px;
+        color: #2B2F33;
+        padding: 8px 14px;
+        display: inline-block;
+        font-weight: 500;
+        border-radius: 12px;
+    }
+
+    .nav-bar-middle a:hover {
+        color: #0396ff;
+        background-color: #e6f4ff;
+    }
+
+    /* banner start */
+    .banner {
+        position: relative;
+    }
+
+    /* banner end */
+
+    /* search start */
+
+
+    .form-search>div {
+        position: absolute;
+        bottom: -30px;
+        right: 0;
+        left: 0;
+        background-color: white;
+        padding: 20px 10px;
+    }
+
+    .form-search .btn {
+        width: 200px;
+    }
+
+    .form-search-item {
+        width: calc(100% / 5);
+    }
+
+    /* search end */
+
+    /* why choose start */
+    .why-choose {
+        max-width: 1200px;
+        margin: 100px auto 0;
+    }
+
+    .why-choose .block-item {
+        width: 395px;
+    }
+
+    /* why choose end */
+
+    /* expearience start */
+    .expearience .block-title {
+        width: 500px;
+    }
+
+    /* expearience end */
+
+    /* all tour start */
+    .list-tour-wrapper {
+        grid-template-areas: "a a a" !important;
+    }
+
+    /* all tour end */
+
+    /* blog statr */
+    .blog .sidebar-blog {
+        max-width: 310px;
+        height: fit-content;
+    }
+
+    /* blog end */
+}
